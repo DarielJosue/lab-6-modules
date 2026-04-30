@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>To-Do App</title>
+    <link rel="stylesheet" href="./css/global.css" />
+  </head>
+  <body>
+    <main class="app">
+      <section class="todo-card">
+        <h1 class="title">To-Do App</h1>
+        <form class="todo-form" id="todoForm">
+          <input
+            type="text"
+            id="taskInput"
+            class="task-input"
+            placeholder="Escribe una tarea..."
+            autocomplete="off"
+          />
+          <button type="submit" class="add-button">Agregar</button>
+        </form>
+
+        <p class="error-message" id="errorMessage"></p>
+
+        <div class="counter-box">
+          <span class="counter-label">Tareas pendientes:</span>
+          <span class="counter-number" id="pendingCount">0</span>
+        </div>
+
+        <ul class="task-list" id="taskList"></ul>
+      </section>
+    </main>
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>
